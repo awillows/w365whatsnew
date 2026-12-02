@@ -1,16 +1,16 @@
 {
-  "lastUpdated": "2026-11-30T19:59:06Z",
+  "lastUpdated": "2026-12-02T04:03:48Z",
   "announcements": [
     {
-      "date": "2026-11-18",
+      "date": "2026-12-01",
       "source": "windowsapp",
-      "title": "Version 2.0.1744.0(Insider)",
-      "desc": "Improved accessibility in the connection experience to make navigation and interaction more reliable. Fixed an issue where the AI-enabled indicator could be missing for eligible Cloud PCs. Improved app startup and RemoteApp icon loading reliability by optimizing cache validation behavior.",
+      "title": "Version 2.0.1747.0",
+      "desc": "Updated the offline installer to include dependencies for a simpler setup experience. Improved accessibility in the connection experience to make navigation and interaction more reliable. Improved app startup and RemoteApp icon loading reliability by optimizing cache validation behavior. Improved the connection experience with accessibility enhancements. Improved connection startup reliability ...",
       "category": "Apps",
       "tags": [],
-      "url": "https://learn.microsoft.com/en-us/windows-app/whats-new#version-2017440-insider",
+      "url": "https://learn.microsoft.com/en-us/windows-app/whats-new#version-2017470",
       "platform": "Windows",
-      "id": "a-059b63d378"
+      "id": "a-4290cbe059"
     },
     {
       "date": "2026-11-17",
@@ -101,7 +101,7 @@
       "date": "2026-11-16",
       "source": "enterprise",
       "title": "License and utilization report (Public Preview)",
-      "desc": "A new License and utilization report is now available in public preview for Windows 365. The report helps IT administrators monitor how licenses are allocated and used in their environment. It shows assigned and unassigned licenses by SKU, peak concurrent Cloud PC connections, total usage hours, and usage trends over a selectable period of up to 180 days. For more information, see License and u...",
+      "desc": "A new License and utilization report is now available in public preview for Windows 365. The report helps IT administrators monitor how licenses are allocated and used in their environment. It shows assigned and available licenses by SKU, peak concurrent Cloud PC connections, total usage hours, and usage trends over a selectable period of up to 180 days. For more information, see License and ut...",
       "category": "Monitor & Troubleshoot",
       "tags": [
         "preview"
@@ -144,6 +144,18 @@
       ],
       "url": "https://learn.microsoft.com/en-us/windows-365/enterprise/whats-new#move-cloud-pcs-to-a-different-region-or-network-public-preview",
       "id": "a-fd39ff6f85"
+    },
+    {
+      "date": "2026-11-16",
+      "source": "enterprise",
+      "title": "Display Protection for Windows 365 is now generally available",
+      "desc": "Display Protection for Windows 365 is now generally available. Display Protection helps protect sensitive content displayed during Cloud PC sessions by securing the display path between the Cloud PC and supported endpoint devices. Administrators can configure the level of display protection in Microsoft Intune, including requiring hardware-based protection on the endpoint. Display Protection is...",
+      "category": "Device Management",
+      "tags": [
+        "ga"
+      ],
+      "url": "https://learn.microsoft.com/en-us/windows-365/enterprise/whats-new#display-protection-for-windows-365-is-now-generally-available",
+      "id": "a-7c01c385db"
     },
     {
       "date": "2026-11-16",
