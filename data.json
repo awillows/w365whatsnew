@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-04T15:42:14Z",
+  "lastUpdated": "2026-12-05T16:08:09Z",
   "announcements": [
     {
       "date": "2026-12-01",
@@ -235,15 +235,15 @@
     {
       "date": "2026-11-10",
       "source": "windowsapp",
-      "title": "Version 11.0.26101.14228 (Beta)",
+      "title": "Version 11.0.26101.14394",
       "desc": "Multiple-monitor support on Chromebooks (Preview): Expand your Windows 365 or Azure Virtual Desktop workspace across up to four monitors on supported Chromebooks for a more productive multitasking experience. Learn more in Configure display settings in Windows App . Enhanced accessibility, including improved TalkBack navigation and larger text support. Additional usability, security, and reliab...",
       "category": "Device Security",
       "tags": [
         "preview"
       ],
-      "url": "https://learn.microsoft.com/en-us/windows-app/whats-new#version-1102610114228-beta",
+      "url": "https://learn.microsoft.com/en-us/windows-app/whats-new#version-1102610114394",
       "platform": "Android/Chrome OS",
-      "id": "a-8727a4972e"
+      "id": "a-eaea2b25cf"
     },
     {
       "date": "2026-11-09",

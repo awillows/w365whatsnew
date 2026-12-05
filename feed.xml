@@ -168,9 +168,9 @@
       <description>CVE-2026-119824 CVE-2026-119839 CVE-2026-95908 CVE-2026-119932 CVE-2026-95964 CVE-2026-119858 CVE-2026-108417 CVE-2026-108418 CVE-2026-108419 CVE-2026-119934 CVE-2026-121678</description>
     </item>
     <item>
-      <title>[Windows App - Android/Chrome OS] Version 11.0.26101.14228 (Beta)</title>
-      <link>https://learn.microsoft.com/en-us/windows-app/whats-new#version-1102610114228-beta</link>
-      <guid isPermaLink="false">a-8727a4972e</guid>
+      <title>[Windows App - Android/Chrome OS] Version 11.0.26101.14394</title>
+      <link>https://learn.microsoft.com/en-us/windows-app/whats-new#version-1102610114394</link>
+      <guid isPermaLink="false">a-eaea2b25cf</guid>
       <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
       <category>Windows App - Android/Chrome OS</category>
       <description>Multiple-monitor support on Chromebooks (Preview): Expand your Windows 365 or Azure Virtual Desktop workspace across up to four monitors on supported Chromebooks for a more productive multitasking experience. Learn more in Configure display settings in Windows App . Enhanced accessibility, including improved TalkBack navigation and larger text support. Additional usability, security, and reliab...</description>
