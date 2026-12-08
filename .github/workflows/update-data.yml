@@ -2,8 +2,8 @@ name: Update What's New Data
 
 on:
   schedule:
-    # Run daily at 07:00 UTC (morning in most US/EU time zones)
-    - cron: '0 7 * * *'
+    # 06:17 UTC: off the top of the hour, when GitHub's scheduled-run queue is busiest and delays/drops jobs
+    - cron: '17 6 * * *'
   workflow_dispatch: # Allow manual trigger from the Actions tab
 
 permissions:
