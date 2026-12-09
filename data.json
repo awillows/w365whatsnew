@@ -1,6 +1,42 @@
 {
-  "lastUpdated": "2026-12-08T19:20:49Z",
+  "lastUpdated": "2026-12-09T20:48:27Z",
   "announcements": [
+    {
+      "date": "2026-12-07",
+      "source": "enterprise",
+      "title": "User settings (legacy) policy editing is being disabled in Cloud PC Settings (Public Preview)",
+      "desc": "As part of the User settings (legacy) transition, we're rolling out changes to Cloud PC Settings in the Microsoft Intune admin center. The ability to edit User settings (legacy) policies is being disabled. Creating new User settings (legacy) policies was previously disabled. Existing User settings (legacy) policies continue to apply and can still be viewed and deleted. To make changes, recreate...",
+      "category": "Device Management",
+      "tags": [
+        "preview"
+      ],
+      "url": "https://learn.microsoft.com/en-us/windows-365/enterprise/whats-new#user-settings-legacy-policy-editing-is-being-disabled-in-cloud-pc-settings-public-preview",
+      "id": "a-07147afe0a"
+    },
+    {
+      "date": "2026-12-07",
+      "source": "enterprise",
+      "title": "All users and all devices targeting for Cloud PC Settings now generally available",
+      "desc": "IT administrators can assign Cloud PC Settings to all users or all devices, depending on the settings object. This targeting capability is now generally available. For more information, see the Cloud PC configurations , Windows App settings , and Remote Connection Experience documentation.",
+      "category": "Apps",
+      "tags": [
+        "ga"
+      ],
+      "url": "https://learn.microsoft.com/en-us/windows-365/enterprise/whats-new#all-users-and-all-devices-targeting-for-cloud-pc-settings-now-generally-available",
+      "id": "a-3c5710dac9"
+    },
+    {
+      "date": "2026-12-07",
+      "source": "enterprise",
+      "title": "Cloud PC maintenance windows renamed to scheduled bulk actions (Public Preview)",
+      "desc": "Cloud PC maintenance windows are now named scheduled bulk actions in the Microsoft Intune admin center. Administrators can continue to schedule bulk resize actions on Cloud PCs. This is a name change only: existing configurations and Microsoft Graph APIs are unchanged, and no administrator action is required. For more information, see Cloud PC scheduled bulk actions (preview) .",
+      "category": "Device Management",
+      "tags": [
+        "preview"
+      ],
+      "url": "https://learn.microsoft.com/en-us/windows-365/enterprise/whats-new#cloud-pc-maintenance-windows-renamed-to-scheduled-bulk-actions-public-preview",
+      "id": "a-2f2219e2cc"
+    },
     {
       "date": "2026-12-01",
       "source": "windowsapp",
