@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T20:48:27Z",
+  "lastUpdated": "2026-12-10T15:58:15Z",
   "announcements": [
     {
       "date": "2026-12-07",
@@ -36,6 +36,36 @@
       ],
       "url": "https://learn.microsoft.com/en-us/windows-365/enterprise/whats-new#cloud-pc-maintenance-windows-renamed-to-scheduled-bulk-actions-public-preview",
       "id": "a-2f2219e2cc"
+    },
+    {
+      "date": "2026-12-07",
+      "source": "link",
+      "title": "Diagnostic reports",
+      "desc": "After signing in, you can view the mobile device management (MDM) diagnostic report from Quick Settings : go to About > Diagnostic reports . This is the same MDM Diagnostic Information report that Windows creates, which shows the device's management settings, policies, and certificates. For more information, see Collect MDM logs . The Licensing and Device tabs aren't available yet. Depending on...",
+      "category": "Monitor & Troubleshoot",
+      "tags": [],
+      "url": "https://learn.microsoft.com/en-us/windows-365/link/whats-new#diagnostic-reports",
+      "id": "a-6f86223d94"
+    },
+    {
+      "date": "2026-12-07",
+      "source": "link",
+      "title": "Sign-in, menu, and accessibility",
+      "desc": "Fixed an issue where, after you signed in without an internet connection, the No Internet screen on some devices didn't show available Wi-Fi networks, so you couldn't connect. The Connection Center actions menu shows all available Cloud PC actions. Press Windows logo key + Minus sign (-) on the work or school sign-in screen to zoom out with Magnifier.",
+      "category": "End User Experience",
+      "tags": [],
+      "url": "https://learn.microsoft.com/en-us/windows-365/link/whats-new#sign-in-menu-and-accessibility",
+      "id": "a-4ef9fb95d1"
+    },
+    {
+      "date": "2026-12-07",
+      "source": "link",
+      "title": "Other improvements and fixes",
+      "desc": "The Wi-Fi network list in Quick Settings has an updated design, and you can now forget a saved network from the list. This update also improves keyboard focus in dialogs and menus, and Narrator support.",
+      "category": "Device Management",
+      "tags": [],
+      "url": "https://learn.microsoft.com/en-us/windows-365/link/whats-new#other-improvements-and-fixes",
+      "id": "a-0b5f2e0385"
     },
     {
       "date": "2026-12-01",

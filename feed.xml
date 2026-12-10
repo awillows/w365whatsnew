@@ -32,6 +32,30 @@
       <description>Cloud PC maintenance windows are now named scheduled bulk actions in the Microsoft Intune admin center. Administrators can continue to schedule bulk resize actions on Cloud PCs. This is a name change only: existing configurations and Microsoft Graph APIs are unchanged, and no administrator action is required. For more information, see Cloud PC scheduled bulk actions (preview) .</description>
     </item>
     <item>
+      <title>[Windows 365 Link] Diagnostic reports</title>
+      <link>https://learn.microsoft.com/en-us/windows-365/link/whats-new#diagnostic-reports</link>
+      <guid isPermaLink="false">a-6f86223d94</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Windows 365 Link</category>
+      <description>After signing in, you can view the mobile device management (MDM) diagnostic report from Quick Settings : go to About &gt; Diagnostic reports . This is the same MDM Diagnostic Information report that Windows creates, which shows the device's management settings, policies, and certificates. For more information, see Collect MDM logs . The Licensing and Device tabs aren't available yet. Depending on...</description>
+    </item>
+    <item>
+      <title>[Windows 365 Link] Sign-in, menu, and accessibility</title>
+      <link>https://learn.microsoft.com/en-us/windows-365/link/whats-new#sign-in-menu-and-accessibility</link>
+      <guid isPermaLink="false">a-4ef9fb95d1</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Windows 365 Link</category>
+      <description>Fixed an issue where, after you signed in without an internet connection, the No Internet screen on some devices didn't show available Wi-Fi networks, so you couldn't connect. The Connection Center actions menu shows all available Cloud PC actions. Press Windows logo key + Minus sign (-) on the work or school sign-in screen to zoom out with Magnifier.</description>
+    </item>
+    <item>
+      <title>[Windows 365 Link] Other improvements and fixes</title>
+      <link>https://learn.microsoft.com/en-us/windows-365/link/whats-new#other-improvements-and-fixes</link>
+      <guid isPermaLink="false">a-0b5f2e0385</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Windows 365 Link</category>
+      <description>The Wi-Fi network list in Quick Settings has an updated design, and you can now forget a saved network from the list. This update also improves keyboard focus in dialogs and menus, and Narrator support.</description>
+    </item>
+    <item>
       <title>[Windows App - Windows] Version 2.0.1747.0</title>
       <link>https://learn.microsoft.com/en-us/windows-app/whats-new#version-2017470</link>
       <guid isPermaLink="false">a-4290cbe059</guid>
@@ -382,30 +406,6 @@
       <pubDate>Mon, 12 Oct 2026 00:00:00 +0000</pubDate>
       <category>Windows 365 Link</category>
       <description>This build includes the security updates described in October 2026 Security Updates .</description>
-    </item>
-    <item>
-      <title>[Windows App - Windows] Version 2.0.1482.0</title>
-      <link>https://learn.microsoft.com/en-us/windows-app/whats-new#version-2014820</link>
-      <guid isPermaLink="false">a-6ef55b89ae</guid>
-      <pubDate>Tue, 06 Oct 2026 00:00:00 +0000</pubDate>
-      <category>Windows App - Windows</category>
-      <description>Remote PC connections is now generally available. Fixed an issue where endpoint reachability health checks could incorrectly report failures when running behind an authenticated proxy. Improved connection reliability by addressing issues that could cause remote sessions to disconnect or close unexpectedly. Improved diagnostics when reconnecting to a remote session.</description>
-    </item>
-    <item>
-      <title>[Windows App - Web browser] Version 2026.0.8033.6</title>
-      <link>https://learn.microsoft.com/en-us/windows-app/whats-new#version-2026080336</link>
-      <guid isPermaLink="false">a-c094434a25</guid>
-      <pubDate>Tue, 06 Oct 2026 00:00:00 +0000</pubDate>
-      <category>Windows App - Web browser</category>
-      <description>Windows App on the web is now generally available for Windows 365 Government (GCC High). Users in GCC High environments can sign in and connect to their Windows 365 Government Cloud PCs from a web browser. Windows App on the web is now generally available for Azure Virtual Desktop in Azure Government. Users can sign in and connect to their Azure Virtual Desktop resources in Azure Government fro...</description>
-    </item>
-    <item>
-      <title>[Enterprise &amp; Flex] All users and all devices targeting for Cloud PC Settings (Public Preview)</title>
-      <link>https://learn.microsoft.com/en-us/windows-365/enterprise/whats-new#all-users-and-all-devices-targeting-for-cloud-pc-settings-public-preview</link>
-      <guid isPermaLink="false">a-2df9cd70c5</guid>
-      <pubDate>Mon, 05 Oct 2026 00:00:00 +0000</pubDate>
-      <category>Enterprise &amp; Flex</category>
-      <description>IT administrators can now assign Cloud PC Settings to user groups, device groups, all users, or all devices, depending on the settings object. For more information, see the Cloud PC configurations , Windows App settings , and Remote Connection Experience documentation.</description>
     </item>
   </channel>
 </rss>
