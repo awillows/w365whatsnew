@@ -32,6 +32,14 @@
       <description>Cloud PC maintenance windows are now named scheduled bulk actions in the Microsoft Intune admin center. Administrators can continue to schedule bulk resize actions on Cloud PCs. This is a name change only: existing configurations and Microsoft Graph APIs are unchanged, and no administrator action is required. For more information, see Cloud PC scheduled bulk actions (preview) .</description>
     </item>
     <item>
+      <title>[Windows 365 Link] Plugin configuration (preview)</title>
+      <link>https://learn.microsoft.com/en-us/windows-365/link/whats-new#plugin-configuration-preview</link>
+      <guid isPermaLink="false">a-d3943aa68c</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Windows 365 Link</category>
+      <description>You can configure Zoom VDI and Cisco Webex VDI plugins on Windows 365 Link devices to optimize meetings by offloading audio and video processing from the Cloud PC to the local device. Use a remote connection experience policy in Microsoft Intune to enable automatic plugin installation when users connect to targeted Cloud PCs. For setup instructions and prerequisites, see Plugin configuration (p...</description>
+    </item>
+    <item>
       <title>[Windows 365 Link] Diagnostic reports</title>
       <link>https://learn.microsoft.com/en-us/windows-365/link/whats-new#diagnostic-reports</link>
       <guid isPermaLink="false">a-6f86223d94</guid>
@@ -398,14 +406,6 @@
       <pubDate>Mon, 12 Oct 2026 00:00:00 +0000</pubDate>
       <category>Windows 365 Link</category>
       <description>We've made accessibility improvements and improved connection and display reliability. This update fixes an issue that could cause black boxes or other graphics glitches during a Cloud PC session. Cloud PC cards now show the correct status icon while a Flex Cloud PC is starting or turned off. When a Cloud PC is busy, the error messages are clearer, and you now see a confirmation when you copy c...</description>
-    </item>
-    <item>
-      <title>[Windows 365 Link] Security updates</title>
-      <link>https://learn.microsoft.com/en-us/windows-365/link/whats-new#security-updates-2</link>
-      <guid isPermaLink="false">a-02fb28c723</guid>
-      <pubDate>Mon, 12 Oct 2026 00:00:00 +0000</pubDate>
-      <category>Windows 365 Link</category>
-      <description>This build includes the security updates described in October 2026 Security Updates .</description>
     </item>
   </channel>
 </rss>

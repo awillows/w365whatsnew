@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-10T22:33:00Z",
+  "lastUpdated": "2026-12-11T23:22:29Z",
   "announcements": [
     {
       "date": "2026-12-07",
@@ -36,6 +36,18 @@
       ],
       "url": "https://learn.microsoft.com/en-us/windows-365/enterprise/whats-new#cloud-pc-maintenance-windows-renamed-to-scheduled-bulk-actions-public-preview",
       "id": "a-2f2219e2cc"
+    },
+    {
+      "date": "2026-12-07",
+      "source": "link",
+      "title": "Plugin configuration (preview)",
+      "desc": "You can configure Zoom VDI and Cisco Webex VDI plugins on Windows 365 Link devices to optimize meetings by offloading audio and video processing from the Cloud PC to the local device. Use a remote connection experience policy in Microsoft Intune to enable automatic plugin installation when users connect to targeted Cloud PCs. For setup instructions and prerequisites, see Plugin configuration (p...",
+      "category": "Device Management",
+      "tags": [
+        "preview"
+      ],
+      "url": "https://learn.microsoft.com/en-us/windows-365/link/whats-new#plugin-configuration-preview",
+      "id": "a-d3943aa68c"
     },
     {
       "date": "2026-12-07",
