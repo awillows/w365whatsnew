@@ -6,7 +6,23 @@
     <link>https://awillows.github.io/w365whatsnew/</link>
     <description>Announcements from Windows 365 Enterprise &amp; Flex, Business, Link, Windows 365 for Agents and Windows App, aggregated from Microsoft Learn.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 07 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>[Enterprise &amp; Flex] Multiple User Group Support for Windows 365 Flex Shared</title>
+      <link>https://learn.microsoft.com/en-us/windows-365/enterprise/whats-new#multiple-user-group-support-for-windows-365-flex-shared</link>
+      <guid isPermaLink="false">a-c2964af59a</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Enterprise &amp; Flex</category>
+      <description>Multiple user group assignment for Windows 365 Flex in shared mode is now generally available. Administrators can assign up to 10 Microsoft Entra user groups to a single provisioning policy. The user groups can be added or updated as needed after the provisioning policy is created without deleting and recreating the collection, preserving existing user profiles and configuration. For more infor...</description>
+    </item>
+    <item>
+      <title>[Windows App - Windows] Version 2.0.1750.0</title>
+      <link>https://learn.microsoft.com/en-us/windows-app/whats-new#version-2017500</link>
+      <guid isPermaLink="false">a-ce8976fe9b</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Windows App - Windows</category>
+      <description>CVE-2026-135317 CVE-2026-128157 CVE-2026-129196 CVE-2026-122208 CVE-2026-122213 CVE-2026-122273 CVE-2026-144368</description>
+    </item>
     <item>
       <title>[Enterprise &amp; Flex] User settings (legacy) policy editing is being disabled in Cloud PC Settings (Public Preview)</title>
       <link>https://learn.microsoft.com/en-us/windows-365/enterprise/whats-new#user-settings-legacy-policy-editing-is-being-disabled-in-cloud-pc-settings-public-preview</link>
@@ -390,22 +406,6 @@
       <pubDate>Mon, 12 Oct 2026 00:00:00 +0000</pubDate>
       <category>Windows 365 Link</category>
       <description>If something goes wrong with your Cloud PC connection, it no longer affects the rest of Windows 365 Link. Your device stays responsive, so you can get back to your Cloud PC faster.</description>
-    </item>
-    <item>
-      <title>[Windows 365 Link] Windows 365 Flex naming</title>
-      <link>https://learn.microsoft.com/en-us/windows-365/link/whats-new#windows-365-flex-naming</link>
-      <guid isPermaLink="false">a-6cd15d2358</guid>
-      <pubDate>Mon, 12 Oct 2026 00:00:00 +0000</pubDate>
-      <category>Windows 365 Link</category>
-      <description>Windows 365 Frontline is now Windows 365 Flex . Cloud PC cards on Windows 365 Link now show Flex and Flex Shared instead of Frontline and Frontline Shared . These Cloud PCs work the same as before.</description>
-    </item>
-    <item>
-      <title>[Windows 365 Link] Bug fixes and performance improvements</title>
-      <link>https://learn.microsoft.com/en-us/windows-365/link/whats-new#bug-fixes-and-performance-improvements-1</link>
-      <guid isPermaLink="false">a-65d5cabf7f</guid>
-      <pubDate>Mon, 12 Oct 2026 00:00:00 +0000</pubDate>
-      <category>Windows 365 Link</category>
-      <description>We've made accessibility improvements and improved connection and display reliability. This update fixes an issue that could cause black boxes or other graphics glitches during a Cloud PC session. Cloud PC cards now show the correct status icon while a Flex Cloud PC is starting or turned off. When a Cloud PC is busy, the error messages are clearer, and you now see a confirmation when you copy c...</description>
     </item>
   </channel>
 </rss>

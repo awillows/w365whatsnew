@@ -1,6 +1,30 @@
 {
-  "lastUpdated": "2026-12-15T01:30:31Z",
+  "lastUpdated": "2026-12-16T02:15:47Z",
   "announcements": [
+    {
+      "date": "2026-12-14",
+      "source": "enterprise",
+      "title": "Multiple User Group Support for Windows 365 Flex Shared",
+      "desc": "Multiple user group assignment for Windows 365 Flex in shared mode is now generally available. Administrators can assign up to 10 Microsoft Entra user groups to a single provisioning policy. The user groups can be added or updated as needed after the provisioning policy is created without deleting and recreating the collection, preserving existing user profiles and configuration. For more infor...",
+      "category": "Provisioning",
+      "tags": [
+        "ga",
+        "flex"
+      ],
+      "url": "https://learn.microsoft.com/en-us/windows-365/enterprise/whats-new#multiple-user-group-support-for-windows-365-flex-shared",
+      "id": "a-c2964af59a"
+    },
+    {
+      "date": "2026-12-08",
+      "source": "windowsapp",
+      "title": "Version 2.0.1750.0",
+      "desc": "CVE-2026-135317 CVE-2026-128157 CVE-2026-129196 CVE-2026-122208 CVE-2026-122213 CVE-2026-122273 CVE-2026-144368",
+      "category": "Device Management",
+      "tags": [],
+      "url": "https://learn.microsoft.com/en-us/windows-app/whats-new#version-2017500",
+      "platform": "Windows",
+      "id": "a-ce8976fe9b"
+    },
     {
       "date": "2026-12-07",
       "source": "enterprise",
