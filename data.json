@@ -1,6 +1,18 @@
 {
-  "lastUpdated": "2026-12-16T02:15:47Z",
+  "lastUpdated": "2026-12-16T17:08:52Z",
   "announcements": [
+    {
+      "date": "2026-12-14",
+      "source": "enterprise",
+      "title": "Auto-deprovisioning setting for Windows 365 Reserve Cloud PCs is now generally available",
+      "desc": "Auto-deprovisioning is an optional setting that helps admins maximize the value of the 10-day entitlement for a Reserve Cloud PC. When enabled, this setting automatically deprovisions Cloud PCs that are provisioned but not actively connected to, based on a threshold configured by the admin. Administrators control availability through Cloud PC configuration settings for Windows 365 in Microsoft ...",
+      "category": "Provisioning",
+      "tags": [
+        "ga"
+      ],
+      "url": "https://learn.microsoft.com/en-us/windows-365/enterprise/whats-new#auto-deprovisioning-setting-for-windows-365-reserve-cloud-pcs-is-now-generally-available",
+      "id": "a-c7facf8af9"
+    },
     {
       "date": "2026-12-14",
       "source": "enterprise",
