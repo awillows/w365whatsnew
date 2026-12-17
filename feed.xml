@@ -56,6 +56,14 @@
       <description>Cloud PC maintenance windows are now named scheduled bulk actions in the Microsoft Intune admin center. Administrators can continue to schedule bulk resize actions on Cloud PCs. This is a name change only: existing configurations and Microsoft Graph APIs are unchanged, and no administrator action is required. For more information, see Cloud PC scheduled bulk actions (preview) .</description>
     </item>
     <item>
+      <title>[Windows 365 Link] New build released: Windows 365 Link December out-of-band update version 26300.10251</title>
+      <link>https://learn.microsoft.com/en-us/windows-365/link/whats-new#new-build-released-windows-365-link-december-out-of-band-update-version-2630010251</link>
+      <guid isPermaLink="false">a-7246d73611</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Windows 365 Link</category>
+      <description>Windows 365 Link devices will receive the December 10, 2026 out-of-band (OOB) security update, which increases the OS build number from 26300.10248 to 26300.10251. This update contains no new features or changes for Windows 365 Link devices, and no action is required. Devices that already installed version 26300.10248 will download and install this update separately, which requires an additiona...</description>
+    </item>
+    <item>
       <title>[Windows 365 Link] Plugin configuration (preview)</title>
       <link>https://learn.microsoft.com/en-us/windows-365/link/whats-new#plugin-configuration-preview</link>
       <guid isPermaLink="false">a-d3943aa68c</guid>
@@ -86,6 +94,14 @@
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
       <category>Windows 365 Link</category>
       <description>The Wi-Fi network list in Quick Settings has an updated design, and you can now forget a saved network from the list. This update also improves keyboard focus in dialogs and menus, and Narrator support.</description>
+    </item>
+    <item>
+      <title>[Windows 365 Link] Security updates</title>
+      <link>https://learn.microsoft.com/en-us/windows-365/link/whats-new#security-updates</link>
+      <guid isPermaLink="false">a-64661d0198</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Windows 365 Link</category>
+      <description>This build includes the security updates described in December 2026 Security Updates .</description>
     </item>
     <item>
       <title>[Windows App - Windows] Version 2.0.1747.0</title>
@@ -193,7 +209,7 @@
     </item>
     <item>
       <title>[Windows 365 Link] Security updates</title>
-      <link>https://learn.microsoft.com/en-us/windows-365/link/whats-new#security-updates</link>
+      <link>https://learn.microsoft.com/en-us/windows-365/link/whats-new#security-updates-1</link>
       <guid isPermaLink="false">a-b5288b4c0b</guid>
       <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
       <category>Windows 365 Link</category>
@@ -305,7 +321,7 @@
     </item>
     <item>
       <title>[Windows 365 Link] Security updates</title>
-      <link>https://learn.microsoft.com/en-us/windows-365/link/whats-new#security-updates-1</link>
+      <link>https://learn.microsoft.com/en-us/windows-365/link/whats-new#security-updates-2</link>
       <guid isPermaLink="false">a-dc9b73f90a</guid>
       <pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate>
       <category>Windows 365 Link</category>
@@ -390,22 +406,6 @@
       <pubDate>Tue, 13 Oct 2026 00:00:00 +0000</pubDate>
       <category>Windows App - Windows</category>
       <description>Fixed an issue where health checks could show incorrect warnings on some versions of Windows, even when users could still connect successfully. CVE-2026-69976 CVE-2026-83688 CVE-2026-97789 CVE-2026-100218 CVE-2026-69536 CVE-2026-85337</description>
-    </item>
-    <item>
-      <title>[Enterprise &amp; Flex] Default display settings for Cloud PCs now generally available</title>
-      <link>https://learn.microsoft.com/en-us/windows-365/enterprise/whats-new#default-display-settings-for-cloud-pcs-now-generally-available</link>
-      <guid isPermaLink="false">a-10c69ecbb6</guid>
-      <pubDate>Mon, 12 Oct 2026 00:00:00 +0000</pubDate>
-      <category>Enterprise &amp; Flex</category>
-      <description>IT administrators can set a default display experience for Windows 365 Cloud PCs by choosing either a single display or all displays. Users can still override the default with their own display preferences in Windows App. For more information, see Remote Connection Experience .</description>
-    </item>
-    <item>
-      <title>[Enterprise &amp; Flex] iOS support for external identities is now generally available</title>
-      <link>https://learn.microsoft.com/en-us/windows-365/enterprise/whats-new#ios-support-for-external-identities-is-now-generally-available</link>
-      <guid isPermaLink="false">a-6a2aa8e854</guid>
-      <pubDate>Mon, 12 Oct 2026 00:00:00 +0000</pubDate>
-      <category>Enterprise &amp; Flex</category>
-      <description>External identity support is now generally available for the Windows App on iOS. For more information on client versions and capabilities, see Compare Windows App features across platforms and devices . For latest information on external identity support, see External identity .</description>
     </item>
   </channel>
 </rss>

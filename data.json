@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-16T17:08:52Z",
+  "lastUpdated": "2026-12-17T12:56:37Z",
   "announcements": [
     {
       "date": "2026-12-14",
@@ -76,6 +76,16 @@
     {
       "date": "2026-12-07",
       "source": "link",
+      "title": "New build released: Windows 365 Link December out-of-band update version 26300.10251",
+      "desc": "Windows 365 Link devices will receive the December 10, 2026 out-of-band (OOB) security update, which increases the OS build number from 26300.10248 to 26300.10251. This update contains no new features or changes for Windows 365 Link devices, and no action is required. Devices that already installed version 26300.10248 will download and install this update separately, which requires an additiona...",
+      "category": "Device Security",
+      "tags": [],
+      "url": "https://learn.microsoft.com/en-us/windows-365/link/whats-new#new-build-released-windows-365-link-december-out-of-band-update-version-2630010251",
+      "id": "a-7246d73611"
+    },
+    {
+      "date": "2026-12-07",
+      "source": "link",
       "title": "Plugin configuration (preview)",
       "desc": "You can configure Zoom VDI and Cisco Webex VDI plugins on Windows 365 Link devices to optimize meetings by offloading audio and video processing from the Cloud PC to the local device. Use a remote connection experience policy in Microsoft Intune to enable automatic plugin installation when users connect to targeted Cloud PCs. For setup instructions and prerequisites, see Plugin configuration (p...",
       "category": "Device Management",
@@ -114,6 +124,16 @@
       "tags": [],
       "url": "https://learn.microsoft.com/en-us/windows-365/link/whats-new#other-improvements-and-fixes",
       "id": "a-0b5f2e0385"
+    },
+    {
+      "date": "2026-12-07",
+      "source": "link",
+      "title": "Security updates",
+      "desc": "This build includes the security updates described in December 2026 Security Updates .",
+      "category": "Device Security",
+      "tags": [],
+      "url": "https://learn.microsoft.com/en-us/windows-365/link/whats-new#security-updates",
+      "id": "a-64661d0198"
     },
     {
       "date": "2026-12-01",
@@ -278,7 +298,7 @@
       "desc": "This update addresses potential security vulnerabilities that might allow escalation of privilege, denial of service, or information disclosure.",
       "category": "Device Security",
       "tags": [],
-      "url": "https://learn.microsoft.com/en-us/windows-365/link/whats-new#security-updates",
+      "url": "https://learn.microsoft.com/en-us/windows-365/link/whats-new#security-updates-1",
       "id": "a-b5288b4c0b"
     },
     {
@@ -431,7 +451,7 @@
       "desc": "This build includes the security updates described in November 2026 Security Updates",
       "category": "Device Security",
       "tags": [],
-      "url": "https://learn.microsoft.com/en-us/windows-365/link/whats-new#security-updates-1",
+      "url": "https://learn.microsoft.com/en-us/windows-365/link/whats-new#security-updates-2",
       "id": "a-dc9b73f90a"
     },
     {
@@ -617,7 +637,7 @@
       "desc": "This build includes the security updates described in October 2026 Security Updates .",
       "category": "Device Security",
       "tags": [],
-      "url": "https://learn.microsoft.com/en-us/windows-365/link/whats-new#security-updates-2",
+      "url": "https://learn.microsoft.com/en-us/windows-365/link/whats-new#security-updates-3",
       "id": "a-02fb28c723"
     },
     {
@@ -903,7 +923,7 @@
       "desc": "This build includes the security updates described in September 2026 Security Updates",
       "category": "Device Security",
       "tags": [],
-      "url": "https://learn.microsoft.com/en-us/windows-365/link/whats-new#security-updates-3",
+      "url": "https://learn.microsoft.com/en-us/windows-365/link/whats-new#security-updates-4",
       "id": "a-7bc8974fe3"
     },
     {
@@ -1238,7 +1258,7 @@
       "desc": "This build includes the security updates described in August 2026 Security Updates - Release Notes - Security Update Guide - Microsoft.",
       "category": "Device Security",
       "tags": [],
-      "url": "https://learn.microsoft.com/en-us/windows-365/link/whats-new#security-updates-4",
+      "url": "https://learn.microsoft.com/en-us/windows-365/link/whats-new#security-updates-5",
       "id": "a-964bba90be"
     },
     {
@@ -1291,7 +1311,7 @@
       "desc": "This release includes updates that help address Intel graphics, chipset, and processor advisories ( INTEL-SA-01356 , INTEL-SA-01371 , INTEL-SA-01372 , INTEL-SA-01427 , INTEL-SA-01428 , and INTEL-SA-01441 ). It also addresses potential security vulnerabilities that may allow escalation of privilege, denial of service, or information disclosure ( CVE-2026-6727 and CVE-2026-6726 ).",
       "category": "Device Security",
       "tags": [],
-      "url": "https://learn.microsoft.com/en-us/windows-365/link/whats-new#security-updates-5",
+      "url": "https://learn.microsoft.com/en-us/windows-365/link/whats-new#security-updates-6",
       "id": "a-bd8ddd8677"
     },
     {
@@ -1540,7 +1560,7 @@
       "desc": "This build includes the security updates described in July 2026 Security Updates - Release Notes - Security Update Guide - Microsoft.",
       "category": "Device Security",
       "tags": [],
-      "url": "https://learn.microsoft.com/en-us/windows-365/link/whats-new#security-updates-6",
+      "url": "https://learn.microsoft.com/en-us/windows-365/link/whats-new#security-updates-7",
       "id": "a-7c68a693d6"
     },
     {
