@@ -1,6 +1,19 @@
 {
-  "lastUpdated": "2026-12-17T12:56:37Z",
+  "lastUpdated": "2026-12-18T12:36:53Z",
   "announcements": [
+    {
+      "date": "2026-12-14",
+      "source": "enterprise",
+      "title": "Expanded availability and storage options for 32 vCPU Cloud PCs (Generally Available)",
+      "desc": "Windows 365 32 vCPU Cloud PCs are now generally available in FedRAMP, GCC and GCC High. With 512 GB, 1 TB, and 2 TB storage options across commercial and Government environments, organizations have greater flexibility to support demanding workloads, including software development, simulations, and data-intensive applications. For more information, see Windows 365 Cloud PC size recommendations .",
+      "category": "Device Management",
+      "tags": [
+        "ga",
+        "government"
+      ],
+      "url": "https://learn.microsoft.com/en-us/windows-365/enterprise/whats-new#expanded-availability-and-storage-options-for-32-vcpu-cloud-pcs-generally-available",
+      "id": "a-e10de15025"
+    },
     {
       "date": "2026-12-14",
       "source": "enterprise",
