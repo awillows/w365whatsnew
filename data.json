@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-18T12:36:53Z",
+  "lastUpdated": "2026-12-19T11:57:19Z",
   "announcements": [
     {
       "date": "2026-12-14",
@@ -38,6 +38,18 @@
       ],
       "url": "https://learn.microsoft.com/en-us/windows-365/enterprise/whats-new#multiple-user-group-support-for-windows-365-flex-shared",
       "id": "a-c2964af59a"
+    },
+    {
+      "date": "2026-12-14",
+      "source": "enterprise",
+      "title": "Basic redirections in Windows 365 Settings (Public Preview)",
+      "desc": "Basic redirection controls in Windows 365 Settings are now available in public preview. IT admins can manage clipboard, drive and storage, USB, and printer redirection for Cloud PCs from a single location. For more information, see Redirections .",
+      "category": "Regions",
+      "tags": [
+        "preview"
+      ],
+      "url": "https://learn.microsoft.com/en-us/windows-365/enterprise/whats-new#basic-redirections-in-windows-365-settings-public-preview",
+      "id": "a-6e87eac7e1"
     },
     {
       "date": "2026-12-08",

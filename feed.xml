@@ -32,6 +32,14 @@
       <description>Multiple user group assignment for Windows 365 Flex in shared mode is now generally available. Administrators can assign up to 10 Microsoft Entra user groups to a single provisioning policy. The user groups can be added or updated as needed after the provisioning policy is created without deleting and recreating the collection, preserving existing user profiles and configuration. For more infor...</description>
     </item>
     <item>
+      <title>[Enterprise &amp; Flex] Basic redirections in Windows 365 Settings (Public Preview)</title>
+      <link>https://learn.microsoft.com/en-us/windows-365/enterprise/whats-new#basic-redirections-in-windows-365-settings-public-preview</link>
+      <guid isPermaLink="false">a-6e87eac7e1</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Enterprise &amp; Flex</category>
+      <description>Basic redirection controls in Windows 365 Settings are now available in public preview. IT admins can manage clipboard, drive and storage, USB, and printer redirection for Cloud PCs from a single location. For more information, see Redirections .</description>
+    </item>
+    <item>
       <title>[Windows App - Windows] Version 2.0.1750.0</title>
       <link>https://learn.microsoft.com/en-us/windows-app/whats-new#version-2017500</link>
       <guid isPermaLink="false">a-ce8976fe9b</guid>
@@ -398,14 +406,6 @@
       <pubDate>Wed, 14 Oct 2026 00:00:00 +0000</pubDate>
       <category>Windows App - macOS</category>
       <description>Added a confirmation dialog for RDP file-based connections, showing the remote PC name and shared local resources. Prevented duplicate desktop sessions when the same connection is launched in quick succession. Improved stability when pinning, unpinning, and reordering apps and devices in the Connection Center. Fixed an issue that could cause the app to become unresponsive when deleting a worksp...</description>
-    </item>
-    <item>
-      <title>[Windows App - iOS/iPadOS] Version 11.3.9 (5948)</title>
-      <link>https://learn.microsoft.com/en-us/windows-app/whats-new#version-1139-5948</link>
-      <guid isPermaLink="false">a-34ea82abb2</guid>
-      <pubDate>Wed, 14 Oct 2026 00:00:00 +0000</pubDate>
-      <category>Windows App - iOS/iPadOS</category>
-      <description>Resolved an issue where relaunching an active PC connection could switch to an existing remote app session. Fixed the Connection Center active connection preview so it reflects and reopens the most recently visited session. Improved handling of missing or invalid saved usernames to help prevent connection failures. Improved authentication reliability when starting multiple connections and refin...</description>
     </item>
   </channel>
 </rss>
