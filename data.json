@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-21T15:03:22Z",
+  "lastUpdated": "2026-12-22T13:55:01Z",
   "announcements": [
     {
       "date": "2026-12-14",
@@ -390,6 +390,17 @@
       "url": "https://learn.microsoft.com/en-us/windows-app/whats-new#version-2014890",
       "platform": "Windows",
       "id": "a-48e6aadd52"
+    },
+    {
+      "date": "2026-11-10",
+      "source": "windowsapp",
+      "title": "Version 11.0.26111.14450",
+      "desc": "Improved the multi-monitor experience on Chromebooks, including display removal, cursor behavior, and watermark rendering. Improved desktop resolution and scaling on Meta Quest and Android XR devices, with Android XR support available through Experimental settings. Fixed session resolution issues when resizing windows in Samsung DeX and improved cursor behavior in RemoteApp sessions. Improved t...",
+      "category": "Apps",
+      "tags": [],
+      "url": "https://learn.microsoft.com/en-us/windows-app/whats-new#version-1102611114450",
+      "platform": "Android/Chrome OS",
+      "id": "a-2f55b239b2"
     },
     {
       "date": "2026-11-10",

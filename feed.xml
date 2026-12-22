@@ -280,6 +280,14 @@
       <description>CVE-2026-119824 CVE-2026-119839 CVE-2026-95908 CVE-2026-119932 CVE-2026-95964 CVE-2026-119858 CVE-2026-108417 CVE-2026-108418 CVE-2026-108419 CVE-2026-119934 CVE-2026-121678</description>
     </item>
     <item>
+      <title>[Windows App - Android/Chrome OS] Version 11.0.26111.14450</title>
+      <link>https://learn.microsoft.com/en-us/windows-app/whats-new#version-1102611114450</link>
+      <guid isPermaLink="false">a-2f55b239b2</guid>
+      <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
+      <category>Windows App - Android/Chrome OS</category>
+      <description>Improved the multi-monitor experience on Chromebooks, including display removal, cursor behavior, and watermark rendering. Improved desktop resolution and scaling on Meta Quest and Android XR devices, with Android XR support available through Experimental settings. Fixed session resolution issues when resizing windows in Samsung DeX and improved cursor behavior in RemoteApp sessions. Improved t...</description>
+    </item>
+    <item>
       <title>[Windows App - Android/Chrome OS] Version 11.0.26101.14394</title>
       <link>https://learn.microsoft.com/en-us/windows-app/whats-new#version-1102610114394</link>
       <guid isPermaLink="false">a-eaea2b25cf</guid>
@@ -398,14 +406,6 @@
       <pubDate>Mon, 19 Oct 2026 00:00:00 +0000</pubDate>
       <category>Enterprise &amp; Flex</category>
       <description>New guidance is available to help you make key architecture and operating-model decisions when deploying Windows 365. It provides recommended cloud-native and Zero Trust-aligned approaches for identity, networking, images, updates, management, user data, clients, and supportability. For more information, see Windows 365 cloud-native and Zero Trust deployment guidance .</description>
-    </item>
-    <item>
-      <title>[Windows App - macOS] Version 11.4.4 (3132)</title>
-      <link>https://learn.microsoft.com/en-us/windows-app/whats-new#version-1144-3132</link>
-      <guid isPermaLink="false">a-d041a40952</guid>
-      <pubDate>Wed, 14 Oct 2026 00:00:00 +0000</pubDate>
-      <category>Windows App - macOS</category>
-      <description>Added a confirmation dialog for RDP file-based connections, showing the remote PC name and shared local resources. Prevented duplicate desktop sessions when the same connection is launched in quick succession. Improved stability when pinning, unpinning, and reordering apps and devices in the Connection Center. Fixed an issue that could cause the app to become unresponsive when deleting a worksp...</description>
     </item>
   </channel>
 </rss>
